@@ -1,0 +1,21 @@
+# Cmake / build
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.pdb
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
